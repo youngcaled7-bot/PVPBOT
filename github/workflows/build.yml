@@ -1,0 +1,16 @@
+name: Build Mcaddon
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package
+        run: |
+          cd PvPBot_BP && zip -r ../PvPBot_BP.mcpack . && cd ..
+          cd PvPBot_RP && zip -r ../PvPBot_RP.mcpack . && cd ..
+          zip PvPBot.mcaddon PvPBot_BP.mcpack PvPBot_RP.mcpack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PvPBot
+          path: PvPBot.mcaddon
