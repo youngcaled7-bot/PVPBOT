@@ -1,34 +1,34 @@
 {
   "format_version": 2,
   "header": {
-    "name": "PvPBot BP",
-    "description": "PvP bots behavior pack",
-    "uuid": "a1b2c3d4-1111-4222-8333-444455556666",
-    "version": [1, 0, 0],
-    "min_engine_version": [1, 20, 0]
+    "name": "PvP Bot BP",
+    "description": "PvP Bot behavior",
+    "uuid": "9d4e7a52-6c1f-48b3-a5d9-3e7f2b8c1a46",
+    "version": [1, 0, 1],
+    "min_engine_version": [1, 21, 0]
   },
   "modules": [
     {
       "type": "data",
-      "uuid": "b2c3d4e5-2222-4333-8444-555566667777",
-      "version": [1, 0, 0]
+      "uuid": "5a2c8e97-3f6d-4b1a-8e4c-9d5f7a2b6c30",
+      "version": [1, 0, 1]
     },
     {
       "type": "script",
       "language": "javascript",
-      "uuid": "d4e5f6a7-4444-4555-8666-777788889999",
-      "version": [1, 0, 0],
+      "uuid": "8e6b3d14-7a9f-42c5-b8d1-4f2e9a6c5b73",
+      "version": [1, 0, 1],
       "entry": "scripts/main.js"
     }
   ],
   "dependencies": [
     {
-      "uuid": "c3d4e5f6-3333-4444-8555-666677778888",
-      "version": [1, 0, 0]
+      "uuid": "7f3a9c21-4b6e-4d8a-9e2f-1a5c8b3d6e90",
+      "version": [1, 0, 1]
     },
     {
       "module_name": "@minecraft/server",
-      "version": "1.11.0-beta"
+      "version": "1.13.0"
     }
   ]
 }
